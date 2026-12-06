@@ -1,0 +1,19 @@
+{
+  "name": "Tallipäiväkirja",
+  "short_name": "Talli",
+  "description": "Hevosen arjen hoito- ja treenipäiväkirja",
+  "lang": "fi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf5f2",
+  "theme_color": "#a96879",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
